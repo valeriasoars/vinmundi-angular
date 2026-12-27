@@ -115,3 +115,15 @@ ng serve
 A aplicação estará disponível em **http://localhost:4200/**.
 
 ---
+
+### Demonstração
+<img width="1627" height="895" alt="Captura de tela 2026-12-26 173710" src="https://github.com/user-attachments/assets/a52b3ece-b835-46dd-944f-91ebe4c75a95" />
+<img width="1336" height="885" alt="Captura de tela 2026-12-26 173644" src="https://github.com/user-attachments/assets/7d542ea2-eda5-42c4-b838-adb3b405bdca" />
+<img width="1897" height="861" alt="Captura de tela 2026-12-26 205836" src="https://github.com/user-attachments/assets/21faa91c-8ca0-4dc3-9325-d9d8f863d5bf" />
+<img width="1682" height="905" alt="Captura de tela 2026-12-26 172634" src="https://github.com/user-attachments/assets/3b93cab4-7add-43e7-b115-e19c526a0f53" />
+<img width="1477" height="881" alt="Captura de tela 2026-12-26 173619" src="https://github.com/user-attachments/assets/085df0f2-3a8d-4c9b-a246-6fcfcce80601" />
+<img width="1707" height="902" alt="Captura de tela 2026-12-26 173739" src="https://github.com/user-attachments/assets/076d8fa0-2f67-46eb-ac7f-079821e4936e" />
+<img width="1825" height="843" alt="Captura de tela 2026-12-26 173751" src="https://github.com/user-attachments/assets/9172f15b-3378-433f-a8cd-742ff795465b" />
+
+
+
